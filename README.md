@@ -4,6 +4,8 @@ The official Rust client SDK for [EventSourcingDB](https://www.eventfoundation.i
 
 The complete documentation of this client SDK, including preconditions, EventQL, observing events, handling errors, Testcontainers, and upgrading, is available at **[https://www.eventfoundation.io/docs/eventsourcingdb/sdks/rust](https://www.eventfoundation.io/docs/eventsourcingdb/sdks/rust)**.
 
+**Stay informed:** To hear about updates and security vulnerabilities, subscribe to the [EventSourcingDB Newsletter](https://www.eventsourcingdb.io/newsletter).
+
 ## Getting Started
 
 The client SDK requires Rust 1.88 or later, and its optional `polars` feature requires Rust 1.95 or later, because of `sysinfo`.
