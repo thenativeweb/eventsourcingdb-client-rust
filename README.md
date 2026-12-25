@@ -8,7 +8,7 @@ The complete documentation of this client SDK, including preconditions, EventQL,
 
 ## Getting Started
 
-The client SDK requires Rust 1.88 or later, and its optional `polars` feature requires Rust 1.95 or later, because of `sysinfo`.
+The client SDK requires Rust 1.100 or later.
 
 Install the client SDK, and the `url` crate, since the client takes the URL of your EventSourcingDB instance as a `Url`, which the SDK does not re-export:
 
