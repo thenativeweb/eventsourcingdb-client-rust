@@ -2,7 +2,7 @@
 name = "eventsourcingdb"
 version = "4.2.5"
 edition = "2024"
-rust-version = "1.88"
+rust-version = "1.100"
 description = "A client library for the EventsourcingDB by the native web."
 repository = "https://github.com/thenativeweb/eventsourcingdb-client-rust"
 license = "MIT"
@@ -40,7 +40,7 @@ thiserror = "2.0.18"
 tokio = { version = "1.52.3", features = ["io-util", "sync", "time"] }
 tokio-util = { version = "0.7.18", features = ["io"] }
 tokio-stream = { version = "0.1.18", features = ["io-util"] }
-typed-builder = "0.23.2"
+typed-builder = "0.24.0"
 url = "2.5.4"
 sha2 = "0.11.0"
 hex = "0.4.3"
