@@ -86,8 +86,7 @@ pub async fn read_json<T: DeserializeOwned>(
 pub async fn read_text(response: Response, stall_timeout: Duration) -> String {
     read_body(response, stall_timeout)
         .await
-        .map(|body| String::from_utf8_lossy(&body).into_owned())
-        .unwrap_or_default()
+        .map_or_default(|body| String::from_utf8_lossy(&body).into_owned())
 }
 
 /// Ends a stream of chunks with the error from [`stalled`] once no chunk arrived for the stall timeout.
