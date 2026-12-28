@@ -24,7 +24,7 @@ jobs:
     - name: Clone repository
       uses: actions/checkout@v7.0.1
     - name: Use Rust
-      uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
+      uses: actions-rust-lang/setup-rust-toolchain@v2.0.2
       with:
         toolchain: stable
         components: clippy, rustfmt
@@ -47,7 +47,7 @@ jobs:
         test -n "$msrv"
         echo "MSRV=$msrv" >> "$GITHUB_ENV"
     - name: Use Rust
-      uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
+      uses: actions-rust-lang/setup-rust-toolchain@v2.0.2
       with:
         toolchain: ${{ env.MSRV }}
         cache: true
